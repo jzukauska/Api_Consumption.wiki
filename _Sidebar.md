@@ -1,1 +1,0 @@
-Design decisions / Functional requirements
